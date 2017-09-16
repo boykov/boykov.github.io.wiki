@@ -1,3 +1,1 @@
 Welcome to the [[Home][boykov.github.io wiki]]!
-
-- <2011-07-08 Пт.> time example
